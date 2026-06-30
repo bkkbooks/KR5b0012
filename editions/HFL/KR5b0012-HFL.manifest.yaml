@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0012/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0012/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄靈寶護諸童子經
+  date: '2015-08-28 23:47:08.838194'
+  source:
+    repository: kanripo
+    path: KR5b0012
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0012_000-HFL.yaml, hash: 'sha256:3fe5205e72a402699719c2861c54b16b4563ffe4248075c30a88a9bd5795e0fb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0012_000-HFL.markers.yaml, hash: 'sha256:37217aac043de2aa085ca679fdd05e68b5380a182b30dc6605e12a7d3ebff4c2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0012_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 919
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d70c85aa7a7e867f59a7411f03a89b8387fc200d7fee8a35680223c38f49a5e5
